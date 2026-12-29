@@ -1,0 +1,197 @@
+﻿CTEST_FULL_OUTPUT
+OpenCV version: 5.2.0-dev
+OpenCV VCS version: f7b7576188
+Build type: Debug Release
+WARNING: build value differs from runtime: Release
+Compiler: C:/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe  (ver 19.44.35228.0)
+Algorithm hint: ALGO_HINT_ACCURATE
+HAL: NO
+Parallel framework: ms-concurrency (nthreads=12)
+CPU features: SSE SSE2 SSE3 *SSE4.1 *SSE4.2 *AVX *FP16 *AVX2 *AVX512-SKX? *AVX512-CLX?
+OpenCL Platforms: 
+    NVIDIA CUDA
+        dGPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (OpenCL 3.0 CUDA)
+    Intel(R) OpenCL Graphics
+        iGPU: Intel(R) UHD Graphics (OpenCL 3.0 NEO )
+Current OpenCL device: 
+    Type = dGPU
+    Name = NVIDIA GeForce RTX 3050 6GB Laptop GPU
+    Version = OpenCL 3.0 CUDA
+    Driver version = 596.49
+    Address bits = 64
+    Compute units = 20
+    Max work group size = 1024
+    Local memory size = 48 KB
+    Max memory allocation size = 1 GB 511 MB 896 KB
+    Double support = Yes
+    Half support = No
+    Host unified memory = No
+    Device extensions:
+        cl_khr_global_int32_base_atomics
+        cl_khr_global_int32_extended_atomics
+        cl_khr_local_int32_base_atomics
+        cl_khr_local_int32_extended_atomics
+        cl_khr_fp64
+        cl_khr_3d_image_writes
+        cl_khr_byte_addressable_store
+        cl_khr_icd
+        cl_khr_gl_sharing
+        cl_nv_compiler_options
+        cl_nv_device_attribute_query
+        cl_nv_pragma_unroll
+        cl_nv_d3d10_sharing
+        cl_khr_d3d10_sharing
+        cl_nv_d3d11_sharing
+        cl_nv_copy_opts
+        cl_nv_create_buffer
+        cl_khr_int64_base_atomics
+        cl_khr_int64_extended_atomics
+        cl_khr_device_uuid
+        cl_khr_pci_bus_info
+        cl_khr_external_semaphore
+        cl_khr_external_memory
+        cl_khr_external_semaphore_win32
+        cl_khr_external_memory_win32
+        cl_khr_semaphore
+    Has AMD Blas = No
+    Has AMD Fft = No
+    Preferred vector width char = 1
+    Preferred vector width short = 1
+    Preferred vector width int = 1
+    Preferred vector width long = 1
+    Preferred vector width float = 1
+    Preferred vector width double = 1
+    Preferred vector width half = 0
+TEST: Skip tests with tags: 'mem_6gb', 'verylong', 'dnn_skip_opencv_backend', 'dnn_skip_cpu', 'dnn_skip_cpu_fp16', 'dnn_skip_ocl', 'dnn_skip_ocl_fp16', 'dnn_skip_onnx_conformance', 'dnn_skip_parser'
+Note: Google Test filter = *Tokenizer*
+[==========] Running 53 tests from 6 test cases.
+[----------] Global test environment set-up.
+[----------] 17 tests from Tokenizer_BPE
+[ RUN      ] Tokenizer_BPE.Tokenizer_GPT2_Tokens
+[       OK ] Tokenizer_BPE.Tokenizer_GPT2_Tokens (176 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_LoadFromDirectory
+[       OK ] Tokenizer_BPE.Tokenizer_LoadFromDirectory (234 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_GPT4
+[       OK ] Tokenizer_BPE.Tokenizer_GPT4 (294 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_GPT4_WhitespaceSplit
+[       OK ] Tokenizer_BPE.Tokenizer_GPT4_WhitespaceSplit (278 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_GPT2
+31373 995 
+Θò┐σ¡ùτ¼ª
+[       OK ] Tokenizer_BPE.Tokenizer_GPT2 (136 ms)
+[ RUN      ] Tokenizer_BPE.SimpleRepeated_GPT2
+[       OK ] Tokenizer_BPE.SimpleRepeated_GPT2 (128 ms)
+[ RUN      ] Tokenizer_BPE.CatastrophicallyRepetitive_GPT2
+[       OK ] Tokenizer_BPE.CatastrophicallyRepetitive_GPT2 (751 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Qwen2_5_English
+[       OK ] Tokenizer_BPE.Tokenizer_Qwen2_5_English (495 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Qwen2_5_Chinese
+[       OK ] Tokenizer_BPE.Tokenizer_Qwen2_5_Chinese (457 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Qwen2_5_Code
+[       OK ] Tokenizer_BPE.Tokenizer_Qwen2_5_Code (454 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Qwen2_5_Numbers
+[       OK ] Tokenizer_BPE.Tokenizer_Qwen2_5_Numbers (480 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Qwen2_5_SpecialTokens
+[       OK ] Tokenizer_BPE.Tokenizer_Qwen2_5_SpecialTokens (458 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Qwen2_5_Roundtrip
+[       OK ] Tokenizer_BPE.Tokenizer_Qwen2_5_Roundtrip (462 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Utf8BoundaryRoundtrip
+[       OK ] Tokenizer_BPE.Tokenizer_Utf8BoundaryRoundtrip (120 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_EncodeChunks_Unsupported
+[       OK ] Tokenizer_BPE.Tokenizer_EncodeChunks_Unsupported (417 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_MalformedUtf8DoesNotRaise
+[       OK ] Tokenizer_BPE.Tokenizer_MalformedUtf8DoesNotRaise (121 ms)
+[ RUN      ] Tokenizer_BPE.Tokenizer_Utf8Strictness
+[       OK ] Tokenizer_BPE.Tokenizer_Utf8Strictness (121 ms)
+[----------] 17 tests from Tokenizer_BPE (5582 ms total)
+
+[----------] 6 tests from Tokenizer_Gemma
+[ RUN      ] Tokenizer_Gemma.Tokenizer_Gemma3_English
+[       OK ] Tokenizer_Gemma.Tokenizer_Gemma3_English (1400 ms)
+[ RUN      ] Tokenizer_Gemma.Tokenizer_Gemma3_Phrase
+[       OK ] Tokenizer_Gemma.Tokenizer_Gemma3_Phrase (1357 ms)
+[ RUN      ] Tokenizer_Gemma.Tokenizer_Gemma3_Mixed
+[       OK ] Tokenizer_Gemma.Tokenizer_Gemma3_Mixed (1297 ms)
+[ RUN      ] Tokenizer_Gemma.Tokenizer_Gemma3_Numbers
+[       OK ] Tokenizer_Gemma.Tokenizer_Gemma3_Numbers (1342 ms)
+[ RUN      ] Tokenizer_Gemma.Tokenizer_Gemma3_SpecialTokens
+[       OK ] Tokenizer_Gemma.Tokenizer_Gemma3_SpecialTokens (1314 ms)
+[ RUN      ] Tokenizer_Gemma.Tokenizer_Gemma3_Roundtrip
+[       OK ] Tokenizer_Gemma.Tokenizer_Gemma3_Roundtrip (1310 ms)
+[----------] 6 tests from Tokenizer_Gemma (8020 ms total)
+
+[----------] 6 tests from Tokenizer_SentencePiece
+[ RUN      ] Tokenizer_SentencePiece.Tokenizer_Gemma2_English
+[       OK ] Tokenizer_SentencePiece.Tokenizer_Gemma2_English (1233 ms)
+[ RUN      ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Phrase
+[       OK ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Phrase (1205 ms)
+[ RUN      ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Mixed
+[       OK ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Mixed (1209 ms)
+[ RUN      ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Numbers
+[       OK ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Numbers (1188 ms)
+[ RUN      ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Roundtrip
+[       OK ] Tokenizer_SentencePiece.Tokenizer_Gemma2_Roundtrip (1260 ms)
+[ RUN      ] Tokenizer_SentencePiece.Tokenizer_EncodeChunks
+[       OK ] Tokenizer_SentencePiece.Tokenizer_EncodeChunks (1176 ms)
+[----------] 6 tests from Tokenizer_SentencePiece (7271 ms total)
+
+[----------] 2 tests from Tokenizer_VLM
+[ RUN      ] Tokenizer_VLM.Tokenizer_PaddleOcrVl_RealModel
+[       OK ] Tokenizer_VLM.Tokenizer_PaddleOcrVl_RealModel (389 ms)
+[ RUN      ] Tokenizer_VLM.Tokenizer_PaddleOcrVl_HfTestData
+[       OK ] Tokenizer_VLM.Tokenizer_PaddleOcrVl_HfTestData (361 ms)
+[----------] 2 tests from Tokenizer_VLM (750 ms total)
+
+[----------] 12 tests from Tokenizer_Unigram
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_BasicEncode
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_BasicEncode (59 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_Numbers
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_Numbers (46 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_Whitespace
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_Whitespace (43 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_UnicodeNormalization
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_UnicodeNormalization (46 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_UnknownChars
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_UnknownChars (43 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_Roundtrip
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_Roundtrip (44 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_EncodeChunks
+[       OK ] Tokenizer_Unigram.Tokenizer_EncodeChunks (44 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_Albert_EncodeChunks
+[       OK ] Tokenizer_Unigram.Tokenizer_Albert_EncodeChunks (50 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_MalformedUtf8
+[       OK ] Tokenizer_Unigram.Tokenizer_MalformedUtf8 (42 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_T5_NormalizerKeepsCase
+[       OK ] Tokenizer_Unigram.Tokenizer_T5_NormalizerKeepsCase (42 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_Albert_SequenceNormalizer
+[       OK ] Tokenizer_Unigram.Tokenizer_Albert_SequenceNormalizer (39 ms)
+[ RUN      ] Tokenizer_Unigram.Tokenizer_Albert_GroundTruth
+[       OK ] Tokenizer_Unigram.Tokenizer_Albert_GroundTruth (40 ms)
+[----------] 12 tests from Tokenizer_Unigram (538 ms total)
+
+[----------] 10 tests from Tokenizer_WordPiece
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_BasicEncode
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_BasicEncode (53 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_Numbers
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_Numbers (28 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_Whitespace
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_Whitespace (32 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_CaseAndSubword
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_CaseAndSubword (30 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_NonAsciiStripping
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_NonAsciiStripping (30 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_Roundtrip
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_Roundtrip (27 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_EncodeChunks
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_EncodeChunks (30 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_StripAccentsNullFollowsLowercase
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_StripAccentsNullFollowsLowercase (35 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_MalformedUtf8
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_MalformedUtf8 (27 ms)
+[ RUN      ] Tokenizer_WordPiece.Tokenizer_Bert_StripAccentsKeepsNonMarkDecompositions
+[       OK ] Tokenizer_WordPiece.Tokenizer_Bert_StripAccentsKeepsNonMarkDecompositions (29 ms)
+[----------] 10 tests from Tokenizer_WordPiece (321 ms total)
+
+[----------] Global test environment tear-down
+[==========] 53 tests from 6 test cases ran. (22482 ms total)
+[  PASSED  ] 53 tests.
